@@ -19,7 +19,7 @@ const om = new ObjectManager(scene, reticle, loader);
 new UI(om);
 
 // Выбор: спавним объект по ретиклу
-reticle.onSelect = () => om.spawn('box');
+reticle.onSelect = () => om.spawn(document.getElementById('sel-model').value);
 
 // Цикл: hit-test + вращение
 let prevTime = 0;
