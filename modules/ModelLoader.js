@@ -10,10 +10,7 @@ export class ModelLoader {
   // Простые PBR-примитивы
   createPrimitive(type) {
     let geometry;
-    if (type === 'cylinder') {
-      geometry = new THREE.CylinderGeometry(0.12, 32, 32);
-      cylinder.rotation.set(Math.PI / 2, 0, 0);
-    }
+    if (type === 'cylinder') geometry = new THREE.CylinderGeometry(0.12, 32, 32);
     else if (type === 'torus') geometry = new THREE.TorusGeometry(0.12, 0.05, 24, 48);
     else geometry = new THREE.BoxGeometry(0.2, 0.2, 0.2).translate(0, 0.1, 0);
 
